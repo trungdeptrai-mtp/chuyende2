@@ -3,8 +3,8 @@
 Ứng dụng đọc báo tổng hợp được phát triển bằng Flutter, áp dụng mô hình kiến trúc **Clean Architecture (MVVM)** và sử dụng **Provider** để quản lý trạng thái.
 
 ## 👨‍🎓 Thông tin sinh viên
-- **Họ và tên:** Trần Văn Cường
-- **MSSV:** 20222142
+- **Họ và tên:** Nguyễn Thành Trung
+- **MSSV:** 20222170
 - **Lớp:** DC.CNTT 13.10.12
 
 ---
