@@ -37,7 +37,7 @@
 
 **Bước 1:** Clone kho lưu trữ này về máy:
 ```bash
-git clone [https://github.com/Tran-van-cuong2002/flutter_news_app.git](https://github.com/Tran-van-cuong2002/flutter_news_app.git)
+git clone [https://github.com/trungdeptrai-mtp/chuyende2)
 
 Bước 2: Di chuyển vào thư mục dự án:
 
